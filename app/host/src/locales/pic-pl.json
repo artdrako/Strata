@@ -1,0 +1,19 @@
+{
+  "pic01": "Pobieranie plików do analizy obrazów (0,9 GB, jednorazowo)…",
+  "pic02": "Sprawdzanie plików do analizy obrazów…",
+  "pic03": "Brak połączenia z internetem. Trwa ładowanie modelu bez analizy obrazów. Po odzyskaniu połączenia załaduj go ponownie.",
+  "pic04": "Na dysku brakuje miejsca na moduł analizy obrazów. Model uruchomi się bez tej funkcji.",
+  "pic05": "Nie udało się pobrać plików do analizy obrazów. Model uruchomiono bez tej funkcji. Spróbuj ponownie później.",
+  "pic06": "Brakuje plików modułu wizyjnego. Model zostanie załadowany bez analizy obrazów.",
+  "pic07": "Pobieranie plików do analizy obrazów",
+  "pic08": "Pliki do analizy obrazów są gotowe.",
+  "pic09": "Brak internetu uniemożliwia pobranie plików do analizy obrazów.",
+  "pic10": "Na dysku brakuje miejsca na pliki do analizy obrazów (około 1 GB).",
+  "pic11": "Nie udało się pobrać plików do analizy obrazów. Ponów pobieranie, aby wznowić je od miejsca przerwania.",
+  "pic12": "Pobrane pliki do analizy obrazów nie przeszły kontroli bezpieczeństwa i zostały usunięte. Spróbuj ponownie.",
+  "pic13": "Nie udało się pobrać plików do analizy obrazów. Spróbuj ponownie.",
+  "pic14": "Pliki do analizy obrazów są gotowe",
+  "pic15": "Załaduj model ponownie, aby włączyć analizę obrazów.",
+  "pic16": "Analiza obrazów jest gotowa.",
+  "pic17": "Model uruchomił się dopiero po wyłączeniu analizy obrazów. Aby ponownie ją włączyć, zwolnij pamięć i załaduj model jeszcze raz."
+}

@@ -1,0 +1,8 @@
+{
+  "r3_01": "Wymaga aktualizacji silnika",
+  "r3_02": "może działać wolniej",
+  "r3_03": "Ten kontekst zajmie około {0} GB pamięci GPU. Na model pozostanie niewiele miejsca. Jeśli nie uda się go uruchomić, wybierz krótszy kontekst.",
+  "r3_04": "Praca · {0}",
+  "r3_05": "Aktywne czaty · {0}",
+  "r3_06": "Wiersze · {0}"
+}
